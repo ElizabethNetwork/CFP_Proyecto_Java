@@ -22,6 +22,7 @@ Genera 5 productos.
 Genera 3 ventas para cada uno de los 5 vendedores.
 
  Estructura de los archivos
+ 
 salesmen_info.txt
 CC;12345678;Camila;Gómez
 CC;23456789;Juan;López

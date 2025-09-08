@@ -1,4 +1,5 @@
 Generador de Archivos de Información para Ventas
+
 Este proyecto en Java tiene como objetivo generar archivos de prueba que simulan información de vendedores, productos y ventas. Es útil para proyectos académicos o simulaciones de sistemas de ventas.
 
  Archivos Generados
